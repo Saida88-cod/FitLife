@@ -6,4 +6,4 @@ user_height = float(input("Введи свой рост в метрах (нап�
 bmi = round(user_weight / (user_height ** 2), 1)
 water_needed = round(user_weight * 30)
 print(f"Привет,{user_name} ({user_age} г.)! твой ИМТ: {bmi}")
-print(f"Твоя норма воды: {round(water_needed/1000, 1)} л. в день")
+print(f"Твоя норма воды: {round(water_needed / 1000, 1)} л. в день")
